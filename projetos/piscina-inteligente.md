@@ -28,7 +28,7 @@ Apresentação na feira de projetos da ETEC em 2025.
 ### Aplicativo Android
 ![Interface de notificação e registro de erro](../media/piscina-inteligente/app-depuracao.jpg)
 
-A captura registra estado desconectado e erro 703 de reprodução; não comprova entrega de alertas. Um APK histórico foi fornecido, mas não é distribuído sem auditoria.
+A captura registra estado desconectado e erro 703 de reprodução; não comprova entrega de alertas. O APK histórico original está disponível para análise documental: [baixar arquivo APK](https://github.com/viniciusdesouzaaraujo/viniciusdesouzaaraujo/raw/main/projetos/piscina-inteligente/app/piscina-inteligente.apk). Consulte as [notas do aplicativo](piscina-inteligente/app/README.md). O instalador não foi executado nem auditado integralmente.
 
 ### Auditoria técnica
 - Firmware histórico utiliza BluetoothSerial, botão e saídas de sinalização.
