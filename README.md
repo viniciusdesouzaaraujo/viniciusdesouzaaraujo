@@ -1,29 +1,33 @@
 # Vinícius de Souza Araújo
 
-**Eletroeletrônica | Automação Industrial | Sistemas Embarcados**
+**Industrial technology · Eletroeletrônica · Automação e sistemas embarcados**
 
-Estudante concluinte do Ensino Médio integrado ao Técnico em Eletroeletrônica pela ETEC Trajano Camargo (2026). Interesse em integração de hardware, software e sistemas de controle. Pretendo iniciar Engenharia de Controle e Automação em 2027.
+Estudante de Eletroeletrônica pela ETEC Trajano Camargo, em formação técnica (2026). Meu foco é integrar hardware, software e processos, da concepção à documentação de evidências. Pretendo seguir Engenharia de Controle e Automação.
 
-## Projetos selecionados
+[**PORTFÓLIO PROFISSIONAL / PROFESSIONAL PORTFOLIO ↗**](https://vinicius-engenharia-portfolio.viniciusdesouz845463.chatgpt.site) · [Laboratório interativo / Interactive lab](https://vinicius-engenharia-portfolio.viniciusdesouz845463.chatgpt.site/#laboratorio)
 
-| Projeto | Área | Situação |
-|:--|:--|:--|
-| [Célula de Automação Industrial](https://github.com/viniciusdesouzaaraujo/industrial-automation-cell) | CLP, Ladder, CODESYS, Factory I/O | Simulação em desenvolvimento |
-| [Piscina Inteligente](https://github.com/viniciusdesouzaaraujo/viniciusdesouzaaraujo/blob/main/projetos/piscina-inteligente.md) | ESP32, Bluetooth e aplicativo Android | Protótipo acadêmico · 2025 |
-| [Luva Elétrica](https://github.com/viniciusdesouzaaraujo/viniciusdesouzaaraujo/blob/main/projetos/luva-eletrica.md) | Eletrônica e prototipagem | TCC acadêmico · 2026 |
-| [Análise de Painéis Solares](https://github.com/viniciusdesouzaaraujo/viniciusdesouzaaraujo/blob/main/projetos/paineis-solares.md) | Energia e eletricidade | Mostra científica · 2024 |
+---
 
-Piscina Inteligente: 4º lugar no eixo ODS 3 da feira de projetos da ETEC (2025).
+## Índice técnico / Technical index
 
-[Aplicativo Android e documentação](https://github.com/viniciusdesouzaaraujo/viniciusdesouzaaraujo/blob/main/projetos/piscina-inteligente/app/README.md) · [Baixar APK histórico](https://github.com/viniciusdesouzaaraujo/viniciusdesouzaaraujo/raw/main/projetos/piscina-inteligente/app/piscina-inteligente.apk)
+| ID | Estudo de caso / Case study | Evidência / Evidence | Estado / Status |
+|---|---|---|---|
+| VA-01 | [Célula industrial / Automation cell](https://github.com/viniciusdesouzaaraujo/industrial-automation-cell) | CODESYS, Factory I/O, Ladder; arquitetura e I/O | Simulação em desenvolvimento / In development |
+| VA-02 | [Piscina Inteligente / Smart Pool](projetos/piscina-inteligente.md) | ESP32, Bluetooth, firmware e aplicativo histórico | Protótipo acadêmico / Academic prototype |
+| VA-03 | [Painéis solares / Solar panel analysis](projetos/paineis-solares.md) | Mostra científica 2024 | Estudo acadêmico / Academic study |
+| VA-04 | [Luva elétrica TW-10 / Electrical glove](projetos/luva-eletrica.md) | TCC, registro documental | Protótipo experimental / Experimental prototype |
 
-## Conhecimentos técnicos
+## Documentação e evidências
 
-- **Automação:** fundamentos de CLPs, Ladder, CODESYS, Factory I/O e Modbus TCP.
-- **Eletrônica:** circuitos, diagramas elétricos, sensores e atuadores.
-- **Sistemas embarcados:** ESP32 e fundamentos de programação.
-- **Projeto e documentação:** AutoCAD, Fusion 360, EasyEDA e relatórios técnicos.
+- [Aplicativo Android histórico / Historical Android app](projetos/piscina-inteligente/app/README.md) — arquivo disponível, não auditado integralmente.
+- [Firmware ESP32 / Firmware record](projetos/piscina-inteligente/firmware/README.md) e [simulação Wokwi / Wokwi diagram](projetos/piscina-inteligente/simulation/diagram.json).
+- Piscina Inteligente: 4º lugar no eixo ODS 3 da feira de projetos da ETEC (2025).
+- Os projetos não representam produtos industriais certificados. As limitações e lacunas de validação estão identificadas em cada estudo.
 
-## Contato profissional
+## Professional overview
 
-[LinkedIn](https://www.linkedin.com/in/vinicius-de-souza-ara%C3%BAjo-3416363a6/)
+Technical electrotechnology student exploring industrial automation, embedded systems, energy efficiency and applied research. Operational experience in a family distribution business complements my interest in process improvement. I aim to pursue Control and Automation Engineering and develop internationally relevant technical skills.
+
+**Contato profissional / Professional contact:** [LinkedIn](https://www.linkedin.com/in/vinicius-de-souza-ara%C3%BAjo-3416363a6/).
+
+*This repository is the technical record; the complementary portfolio presents the professional trajectory, selected projects and educational demonstrations.*
