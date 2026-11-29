@@ -19,6 +19,6 @@ Protótipo exclusivamente acadêmico e experimental. Não é um produto comercia
 ## Evidências
 Apresentação acadêmica realizada em 2026. Registro fotográfico autorizado do protótipo montado. A imagem é documental, não representa certificação de segurança nem demonstração de uso.
 
-![Vista externa do protótipo acadêmico](../media/luva-eletrica/prototipo.jpg)
+[Registro fotográfico histórico do protótipo](../media/luva-eletrica/prototipo.jpg)
 
 [Voltar ao portfólio](../README.md)
