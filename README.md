@@ -13,6 +13,14 @@ Estudante concluinte do Ensino Médio integrado ao Técnico em Eletroeletrônica
 | [Piscina Inteligente](projetos/piscina-inteligente.md) | ESP32, sensores e sinalização | Feira ETEC · 4º lugar no eixo ODS 3 · 2025 |
 | [Análise de Painéis Solares](projetos/paineis-solares.md) | Energia e eletricidade | Mostra Ciência Cidadã · 2024 |
 
+## Evidências de prototipagem
+
+| Luva Elétrica — registro externo | Piscina Inteligente — concepção original |
+|:--:|:--:|
+| [![Protótipo acadêmico da luva](media/luva-eletrica/prototipo.jpg)](projetos/luva-eletrica.md) | [![Esboço original da piscina](media/piscina-inteligente/esboco.jpg)](projetos/piscina-inteligente.md) |
+
+Registros originais dos projetos acadêmicos. Consulte os respectivos estudos de caso para entender as limitações e o estado dos testes.
+
 ## Conhecimentos e ferramentas
 
 | Área | Conhecimentos em desenvolvimento |
