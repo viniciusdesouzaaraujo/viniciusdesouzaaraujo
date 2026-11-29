@@ -19,14 +19,11 @@ Protótipo educacional, sem certificação de segurança ou demonstração de pr
 ## Evidências
 Apresentação na feira de projetos da ETEC em 2025.
 
-### Concepção original
-![Esboço original](../media/piscina-inteligente/esboco.jpg)
+### Registros de desenvolvimento
 
-### Registro de bancada
-![Protótipo em bancada, quadro extraído de vídeo](../media/piscina-inteligente/registro-bancada.jpg)
-
-### Aplicativo Android
-![Interface de notificação e registro de erro](../media/piscina-inteligente/app-depuracao.jpg)
+- [Esboço original](../media/piscina-inteligente/esboco.jpg)
+- [Registro de bancada](../media/piscina-inteligente/registro-bancada.jpg)
+- [Captura histórica do aplicativo](../media/piscina-inteligente/app-depuracao.jpg)
 
 A captura registra estado desconectado e erro 703 de reprodução; não comprova entrega de alertas. O APK histórico original está disponível para análise documental: [baixar arquivo APK](https://github.com/viniciusdesouzaaraujo/viniciusdesouzaaraujo/raw/main/projetos/piscina-inteligente/app/piscina-inteligente.apk). Consulte as [notas do aplicativo](piscina-inteligente/app/README.md). O instalador não foi executado nem auditado integralmente.
 

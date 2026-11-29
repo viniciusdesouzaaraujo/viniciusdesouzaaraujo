@@ -4,7 +4,7 @@
 
 [Baixar APK original](https://github.com/viniciusdesouzaaraujo/viniciusdesouzaaraujo/raw/main/projetos/piscina-inteligente/app/piscina-inteligente.apk)
 
-![Interface do aplicativo](../../../media/piscina-inteligente/app-depuracao.jpg)
+[Captura histórica da interface em depuração](../../../media/piscina-inteligente/app-depuracao.jpg)
 
 ## Integridade e limitações
 
