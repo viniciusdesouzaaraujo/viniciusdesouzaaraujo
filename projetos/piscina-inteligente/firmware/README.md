@@ -2,6 +2,8 @@
 
 [Versão original fornecida pelo autor](historico.ino). Código preservado como registro, não como versão pronta para uso em segurança aquática.
 
+[Diagrama histórico Wokwi](../simulation/diagram.json). Preservado como referência não validada; não utilizar como esquema de montagem física.
+
 ## Auditoria de consistência
 
 | Elemento | Firmware | Diagrama Wokwi fornecido |
