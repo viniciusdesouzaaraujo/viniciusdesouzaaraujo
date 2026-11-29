@@ -1,33 +1,36 @@
-# Vinícius de Souza Araújo
+<a href="https://vinicius-engenharia-portfolio.viniciusdesouz845463.chatgpt.site/"><img src="assets/engineering-header.svg" width="100%" alt="Vinícius de Souza Araújo — Eletroeletrônica, automação e sistemas embarcados. Portfólio técnico." /></a>
 
-**Industrial technology · Eletroeletrônica · Automação e sistemas embarcados**
+<p align="center">
+  <a href="https://vinicius-engenharia-portfolio.viniciusdesouz845463.chatgpt.site/"><b>Portfólio profissional</b></a> ·
+  <a href="https://vinicius-engenharia-portfolio.viniciusdesouz845463.chatgpt.site/#laboratorio">Laboratório interativo</a> ·
+  <a href="https://www.linkedin.com/in/vinicius-de-souza-ara%C3%BAjo-3416363a6/">LinkedIn</a>
+</p>
 
-Estudante de Eletroeletrônica pela ETEC Trajano Camargo, em formação técnica (2026). Meu foco é integrar hardware, software e processos, da concepção à documentação de evidências. Pretendo seguir Engenharia de Controle e Automação.
+Estudante de Eletroeletrônica pela ETEC Trajano Camargo, em formação técnica (2026). Interesse em automação industrial, sistemas embarcados e integração entre hardware, software e processos. Pretendo seguir Engenharia de Controle e Automação.
 
-[**PORTFÓLIO PROFISSIONAL / PROFESSIONAL PORTFOLIO ↗**](https://vinicius-engenharia-portfolio.viniciusdesouz845463.chatgpt.site) · [Laboratório interativo / Interactive lab](https://vinicius-engenharia-portfolio.viniciusdesouz845463.chatgpt.site/#laboratorio)
+## Projetos selecionados
 
----
+| Projeto | Escopo técnico | Estado |
+|:---|:---|:---|
+| [**VA-01 — Célula de automação industrial**](https://github.com/viniciusdesouzaaraujo/industrial-automation-cell) | CODESYS, Factory I/O, Ladder, arquitetura e I/O | Simulação em desenvolvimento |
+| [**VA-02 — Piscina Inteligente**](projetos/piscina-inteligente.md) | ESP32, Bluetooth, firmware e aplicativo Android | Protótipo acadêmico |
+| [**VA-03 — Análise de painéis solares**](projetos/paineis-solares.md) | Energia fotovoltaica e investigação experimental | Estudo acadêmico |
+| [**VA-04 — Luva elétrica TW-10**](projetos/luva-eletrica.md) | Tecnologia vestível e documentação de TCC | Protótipo experimental |
 
-## Índice técnico / Technical index
+## Documentação técnica
 
-| ID | Estudo de caso / Case study | Evidência / Evidence | Estado / Status |
-|---|---|---|---|
-| VA-01 | [Célula industrial / Automation cell](https://github.com/viniciusdesouzaaraujo/industrial-automation-cell) | CODESYS, Factory I/O, Ladder; arquitetura e I/O | Simulação em desenvolvimento / In development |
-| VA-02 | [Piscina Inteligente / Smart Pool](projetos/piscina-inteligente.md) | ESP32, Bluetooth, firmware e aplicativo histórico | Protótipo acadêmico / Academic prototype |
-| VA-03 | [Painéis solares / Solar panel analysis](projetos/paineis-solares.md) | Mostra científica 2024 | Estudo acadêmico / Academic study |
-| VA-04 | [Luva elétrica TW-10 / Electrical glove](projetos/luva-eletrica.md) | TCC, registro documental | Protótipo experimental / Experimental prototype |
+- [Aplicativo Android histórico](projetos/piscina-inteligente/app/README.md) — arquivo disponível, não auditado integralmente.
+- [Firmware ESP32](projetos/piscina-inteligente/firmware/README.md) · [Diagrama Wokwi](projetos/piscina-inteligente/simulation/diagram.json).
+- [Simulação de controle de processo](https://vinicius-engenharia-portfolio.viniciusdesouz845463.chatgpt.site/#laboratorio) — demonstração educacional independente.
 
-## Documentação e evidências
+**Reconhecimento acadêmico:** Piscina Inteligente — 4º lugar no eixo ODS 3 da feira de projetos da ETEC (2025).
 
-- [Aplicativo Android histórico / Historical Android app](projetos/piscina-inteligente/app/README.md) — arquivo disponível, não auditado integralmente.
-- [Firmware ESP32 / Firmware record](projetos/piscina-inteligente/firmware/README.md) e [simulação Wokwi / Wokwi diagram](projetos/piscina-inteligente/simulation/diagram.json).
-- Piscina Inteligente: 4º lugar no eixo ODS 3 da feira de projetos da ETEC (2025).
-- Os projetos não representam produtos industriais certificados. As limitações e lacunas de validação estão identificadas em cada estudo.
+Os estudos não representam produtos industriais certificados. Evidências, limitações e estado de desenvolvimento estão documentados em cada projeto.
 
 ## Professional overview
 
-Technical electrotechnology student exploring industrial automation, embedded systems, energy efficiency and applied research. Operational experience in a family distribution business complements my interest in process improvement. I aim to pursue Control and Automation Engineering and develop internationally relevant technical skills.
+Technical electrotechnology student interested in industrial automation, embedded systems, energy efficiency and applied research. Operational experience in a family distribution business complements my interest in process improvement. I aim to pursue Control and Automation Engineering and develop internationally relevant technical skills.
 
-**Contato profissional / Professional contact:** [LinkedIn](https://www.linkedin.com/in/vinicius-de-souza-ara%C3%BAjo-3416363a6/).
+[View English portfolio](https://vinicius-engenharia-portfolio.viniciusdesouz845463.chatgpt.site/) — language selector available.
 
-*This repository is the technical record; the complementary portfolio presents the professional trajectory, selected projects and educational demonstrations.*
+<sub>Ilustração de capa conceitual, não fotografia de uma instalação real. / Conceptual cover illustration, not a photograph of a real installation.</sub>
