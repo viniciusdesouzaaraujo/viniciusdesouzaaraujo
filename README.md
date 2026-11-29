@@ -1,35 +1,33 @@
-# Olá, eu sou Vinícius de Souza Araújo 👋
+# Vinícius de Souza Araújo
 
-⚡ **Estudante de Eletroeletrônica** | Sistemas Embarcados, Automação & Projetos  
+**Eletroeletrônica · Automação industrial · Sistemas embarcados**
 
+Estudante concluinte do Ensino Médio integrado ao Técnico em Eletroeletrônica pela ETEC Trajano Camargo (2026). Desenvolvo projetos acadêmicos e estudos práticos na integração entre hardware, software e sistemas de controle. Pretendo iniciar Engenharia de Controle e Automação em 2027.
 
----
+## Portfólio técnico
 
-### 👨‍💻 Sobre mim
-Sou estudante do Ensino Médio integrado ao Técnico em Eletroeletrônica na ETEC Trajano Camargo.
-Tenho interesse em automação industrial, sistemas embarcados e integração entre hardware e software.
-Atualmente desenvolvo projetos e estudos envolvendo:
-CLPs e programação Ladder
-CODESYS
-Factory I/O
-ESP32 e microcontroladores
-C/C++
-Eletrônica e sistemas embarcados
-AutoCAD e Autodesk Fusion
-Meu objetivo é desenvolver uma base sólida em automação, mecatrônica e tecnologia industrial por meio de projetos práticos e documentação técnica.
+| Projeto | Área | Estado |
+|:--|:--|:--|
+| [Célula de automação industrial](https://github.com/viniciusdesouzaaraujo/industrial-automation-cell) | CLP, Ladder, CODESYS, Factory I/O | Simulação em desenvolvimento |
+| [Luva Elétrica](projetos/luva-eletrica.md) | Eletrônica e prototipagem acadêmica | TCC apresentado · 2026 |
+| [Piscina Inteligente](projetos/piscina-inteligente.md) | ESP32, sensores e sinalização | Feira ETEC · 4º lugar no eixo ODS 3 · 2025 |
+| [Análise de Painéis Solares](projetos/paineis-solares.md) | Energia e eletricidade | Mostra Ciência Cidadã · 2024 |
 
----
+## Conhecimentos e ferramentas
 
-### 📝 Projetos técnicos 
-Serão publicados aqui conforme forem documentados e concluídos.
-- Em desenvolvimento
-### Célula de Automação Industrial — Factory I/O + CODESYS
-Simulação de uma célula industrial controlada por CLP virtual, utilizando programação Ladder, sensores, atuadores, esteiras e lógica de controle.
-Status: Em desenvolvimento
+| Área | Conhecimentos em desenvolvimento |
+|:--|:--|
+| Automação | CLPs, lógica Ladder, CODESYS, Factory I/O, Modbus TCP |
+| Eletrônica | Circuitos, leitura de diagramas, sensores e atuadores |
+| Sistemas embarcados | ESP32, microcontroladores e fundamentos de programação |
+| Projeto técnico | AutoCAD, Fusion 360 e EasyEDA |
+| Documentação | Relatórios, registros de testes e versionamento |
 
----
+## Abordagem de engenharia
 
-### 🌐 Redes, Contato & Projetos
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-de-souza-ara%C3%BAjo-3416363a6/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:viniciusdesouzaaraujo1@gmail.com)
+Organizo cada projeto por problema, arquitetura, implementação, testes e limitações. Distingo projetos acadêmicos, simulações e protótipos de sistemas industriais efetivamente validados.
+
+## Contato profissional
+
+[LinkedIn](https://www.linkedin.com/in/vinicius-de-souza-ara%C3%BAjo-3416363a6/)
 
