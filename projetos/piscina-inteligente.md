@@ -6,7 +6,7 @@
 Investigar meios eletrônicos de sinalização para auxiliar a supervisão de áreas de piscina.
 
 ## Solução estudada
-Protótipo com ESP32, sensor PIR, comunicação Bluetooth e sinalização audiovisual de alerta.
+Protótipo com ESP32, comunicação Bluetooth e sinalização audiovisual de alerta. O desenho inclui sensor PIR e barreira infravermelha; o diagrama Wokwi enviado inclui também sensor ultrassônico. A versão histórica do firmware aciona alertas por botão, não por leitura dos sensores.
 
 ## Competências aplicadas
 - Integração de sensores e microcontrolador.
@@ -17,6 +17,25 @@ Protótipo com ESP32, sensor PIR, comunicação Bluetooth e sinalização audiov
 Protótipo educacional, sem certificação de segurança ou demonstração de prevenção de afogamentos em condições reais. Não substitui supervisão humana nem barreiras físicas.
 
 ## Evidências
-Apresentação na feira de projetos da ETEC em 2025. Registros técnicos e imagens serão adicionados conforme disponibilidade e autorização.
+Apresentação na feira de projetos da ETEC em 2025.
+
+### Concepção original
+![Esboço original](../media/piscina-inteligente/esboco.jpg)
+
+### Registro de bancada
+![Protótipo em bancada, quadro extraído de vídeo](../media/piscina-inteligente/registro-bancada.jpg)
+
+### Aplicativo Android
+![Interface de notificação e registro de erro](../media/piscina-inteligente/app-depuracao.jpg)
+
+A captura registra estado desconectado e erro 703 de reprodução; não comprova entrega de alertas. Um APK histórico foi fornecido, mas não é distribuído sem auditoria.
+
+### Auditoria técnica
+- Firmware histórico utiliza BluetoothSerial, botão e saídas de sinalização.
+- PIR e ultrassom não são lidos pelo firmware fornecido.
+- GPIOs do código e do diagrama divergem; não assumir compatibilidade.
+- Não há testes documentados de confiabilidade, alcance ou tempo de resposta.
+
+[Código histórico e notas](piscina-inteligente/firmware/README.md)
 
 [Voltar ao portfólio](../README.md)
