@@ -1,0 +1,594 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-breadboard-half",
+      "id": "bb1",
+      "top": -282.3,
+      "left": -63.9,
+      "rotate": 90,
+      "attrs": {
+        "color": "#eeefed"
+      }
+    },
+    {
+      "type": "wokwi-breadboard-half",
+      "id": "bb2",
+      "top": -282.3,
+      "left": -265.5,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": -288,
+      "left": -52.76,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -147.4,
+      "left": 153.6,
+      "attrs": {
+        "color": "green",
+        "xray": "1"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -222,
+      "left": 121.8,
+      "rotate": 90,
+      "attrs": {
+        "color": "red",
+        "flip": ""
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -197.65,
+      "left": 57.6,
+      "attrs": {
+        "value": "150"
+      }
+    },
+    {
+      "type": "wokwi-pir-motion-sensor",
+      "id": "pir1",
+      "top": -447.2,
+      "left": -45.78,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -458.4,
+      "left": -132.6,
+      "attrs": {
+        "volume": "0.1"
+      }
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "ultrasonic1",
+      "top": -401.7,
+      "left": -416.9,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "bb1:13t.e",
+      "bb1:tn.2",
+      "blue",
+      [
+        "v-9.6",
+        "h96",
+        "v-88"
+      ]
+    ],
+    [
+      "pir1:GND",
+      "bb1:tn.3",
+      "blue",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pir1:OUT",
+      "bb1:12b.i",
+      "orange",
+      [
+        "v9.6",
+        "h57.46"
+      ]
+    ],
+    [
+      "bb1:tn.25",
+      "bb2:bn.25",
+      "blue",
+      [
+        "v30.4",
+        "h-374.3",
+        "v-28.8",
+        "h-1.3"
+      ]
+    ],
+    [
+      "bb2:bp.25",
+      "bb1:tp.24",
+      "red",
+      [
+        "h0.9",
+        "v20.8",
+        "h355.2",
+        "v-28.8"
+      ]
+    ],
+    [
+      "bz1:1",
+      "bb2:bn.1",
+      "blue",
+      [
+        "v28.8",
+        "h-87.7"
+      ]
+    ],
+    [
+      "bb1:15b.i",
+      "btn1:1.l",
+      "gold",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "btn1:2.l",
+      "bb1:tn.23",
+      "blue",
+      [
+        "v57.8",
+        "h28.7"
+      ]
+    ],
+    [
+      "bb2:25t.b",
+      "pir1:VCC",
+      "red",
+      [
+        "h-9.6",
+        "v-268.8"
+      ]
+    ],
+    [
+      "bz1:2",
+      "bb2:16t.b",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "bb2:bp.1",
+      "bb2:7t.b",
+      "red",
+      [
+        "v1.6",
+        "h125.7"
+      ]
+    ],
+    [
+      "bb1:7b.i",
+      "bb1:tn.1",
+      "blue",
+      [
+        "h48",
+        "v-48"
+      ]
+    ],
+    [
+      "r1:1",
+      "bb1:14b.i",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "r1:2",
+      "bb1:14t.e",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "led1:A",
+      "bb1:14t.d",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "led1:C",
+      "bb1:13t.d",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "btn1:1.l",
+      "bb1:20t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "btn1:2.l",
+      "bb1:22t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:0",
+      "bb1:20b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:2",
+      "bb1:21b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:4",
+      "bb1:19b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:5",
+      "bb1:16b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:15",
+      "bb1:22b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:16",
+      "bb1:18b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:17",
+      "bb1:17b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:18",
+      "bb1:15b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:19",
+      "bb1:14b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:21",
+      "bb1:12b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:22",
+      "bb1:9b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:23",
+      "bb1:8b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:GND.2",
+      "bb1:7b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:TX",
+      "bb1:10b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:RX",
+      "bb1:11b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:GND.3",
+      "bb1:13b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:D1",
+      "bb1:23b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:D0",
+      "bb1:24b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:CLK",
+      "bb1:25b.j",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:12",
+      "bb2:19t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:13",
+      "bb2:21t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:14",
+      "bb2:18t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:25",
+      "bb2:15t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:26",
+      "bb2:16t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:27",
+      "bb2:17t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:32",
+      "bb2:13t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:33",
+      "bb2:14t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:34",
+      "bb2:11t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:35",
+      "bb2:12t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:3V3",
+      "bb2:7t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:EN",
+      "bb2:8t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:VP",
+      "bb2:9t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:VN",
+      "bb2:10t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:GND.1",
+      "bb2:20t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:D2",
+      "bb2:22t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:D3",
+      "bb2:23t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:CMD",
+      "bb2:24t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "esp:5V",
+      "bb2:25t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "ultrasonic1:VCC",
+      "bb2:bp.2",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "ultrasonic1:GND",
+      "bb2:bn.3",
+      "blue",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "ultrasonic1:TRIG",
+      "bb2:17t.b",
+      "gray",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "ultrasonic1:ECHO",
+      "bb2:18t.b",
+      "white",
+      [
+        "v0"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}
