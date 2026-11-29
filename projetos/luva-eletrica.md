@@ -17,6 +17,8 @@ Participação no desenvolvimento, na documentação e na apresentação acadêm
 Protótipo exclusivamente acadêmico e experimental. Não é um produto comercial, equipamento de proteção ou dispositivo certificado. Este portfólio não disponibiliza instruções de montagem, parâmetros elétricos ou procedimentos de energização.
 
 ## Evidências
-Apresentação acadêmica realizada em 2026. Fotografias e relatório somente serão publicados após revisão de autorização e privacidade da equipe.
+Apresentação acadêmica realizada em 2026. Registro fotográfico autorizado do protótipo montado. A imagem é documental, não representa certificação de segurança nem demonstração de uso.
+
+![Vista externa do protótipo acadêmico](../media/luva-eletrica/prototipo.jpg)
 
 [Voltar ao portfólio](../README.md)
